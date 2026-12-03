@@ -5,7 +5,7 @@ BTEC Level 3 IT student in London, working towards a degree in cybersecurity.
 ## What I'm up to
 - Learning Git and GitHub
 - Building small security projects to practise my skills
-- Currently learning: C+ and Java 
+- Currently learning: C# and Java 
 
 ## Interests
 - Cybersecurity
